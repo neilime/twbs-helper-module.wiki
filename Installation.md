@@ -1,4 +1,4 @@
-# Main Setup
+# Retrieve __TwbsHelper__ module
 
 ## With composer (the faster way)
 
@@ -18,7 +18,9 @@ Clone this project into your `./vendor/` directory.
 
 [Component Installer for Zend Framework 3 Applications](https://github.com/zendframework/zend-component-installer) add automatically the module in your `application.config.php` file
  
-## Enable __TwbsHelper__ module in your `application.config.php` file (Manual)
+## Manually
+
+Enable __TwbsHelper__ module in your `application.config.php` file (Manual)
 
     ```php
     return array(
