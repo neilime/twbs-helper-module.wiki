@@ -36,8 +36,8 @@ Enable __TwbsHelper__ module in your `application.config.php` file (Manual)
 
 ## With __AssetsBundle__ module (easy way)
 
-* Install the [AssetsBundle module](https://github.com/neilime/zf2-twb-bundle/tree/1.0)(1.0)
-* Install [Twitter Bootstrap](https://github.com/twbs/bootstrap/tree/v2.3.2) (v2.3.2)
+* Install the [AssetsBundle module](https://github.com/neilime/zf2-assets-bundle)
+* Install [Twitter Bootstrap](https://github.com/twbs/bootstrap/)
 * Edit the application module configuration file `module/Application/config/module.config.php`, adding the configuration fragment below:
  
     ```php
@@ -61,4 +61,4 @@ Enable __TwbsHelper__ module in your `application.config.php` file (Manual)
 
 ## Manually
 
-* Copy `bootstrap.css` file (available on [Twitter Bootstrap website](https://github.com/twbs/bootstrap/archive/v3.0.0.zip)) into your assets folder and add it in your head scripts
+* Copy `bootstrap.css` file (available on [Twitter Bootstrap website](https://v4-alpha.getbootstrap.com/getting-started/download/#bootstrap-css-and-js)) into your assets folder and add it in your head scripts
