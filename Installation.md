@@ -14,9 +14,9 @@ Clone this project into your `./vendor/` directory.
 
 # Enable __TwbsHelper__ module 
 
-## With Component Installer for Zend Framework 3 Applications  (the faster way)
+## With Component Installer for LaminasApplications  (the fastest way)
 
-[Component Installer for Zend Framework 3 Applications](https://github.com/zendframework/zend-component-installer) add automatically the module in your `application.config.php` file
+[Component Installer for Laminas Applications](https://docs.laminas.dev/laminas-component-installer/) add automatically the module in your `application.config.php` file
  
 ## Manually
 
