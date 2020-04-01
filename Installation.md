@@ -5,7 +5,7 @@
 Add this project in via composer require :
 
 ```bash
-$ composer require neilime/neilime/zf-twbs-helper-module
+$ composer require neilime/neilime/twbs-helper-module
 ```
 
 ## By cloning project (manual)
