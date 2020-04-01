@@ -1,6 +1,6 @@
 # Retrieve __TwbsHelper__ module
 
-## With composer (the faster way)
+## With composer (the fastest way)
 
 Add this project in via composer require :
 
