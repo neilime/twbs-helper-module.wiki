@@ -14,7 +14,7 @@ Clone this project into your `./vendor/` directory.
 
 # Enable __TwbsHelper__ module 
 
-## With Component Installer for LaminasApplications  (the fastest way)
+## With Component Installer for Laminas Applications (the fastest way)
 
 [Component Installer for Laminas Applications](https://docs.laminas.dev/laminas-component-installer/) add automatically the module in your `application.config.php` file
  
